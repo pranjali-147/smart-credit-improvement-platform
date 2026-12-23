@@ -61,23 +61,22 @@ npm run dev
 
 - Frontend: `http://localhost:5173`
 - Backend: `http://localhost:5000`
-
 ## Application Screenshots
 
 ### Dashboard
-![Dashboard](./screenshots/dashboard.png)
+![Dashboard](./screenshots/dashboard.PNG)
 
 ### Credit Profile
-![Credit Profile](./screenshots/credit-profile.png)
+![Credit Profile](./screenshots/credit-profile.PNG)
 
 ### Repayment Simulator
-![Repayment Simulator](./screenshots/repayment-simulator.png)
+![Repayment Simulator](./screenshots/repayment-simulator.PNG)
 
 ### Loan Affordability Calculator
-![Loan Calculator](./screenshots/loan-affordability.png)
+![Loan Calculator](./screenshots/loan-affordability.PNG)
 
 ### Gemini AI Assistant
-![AI Assistant](./screenshots/ai-assistant.png)
+![AI Assistant](./screenshots/ai-assistant.PNG)
 
 ## Future Enhancements
 
