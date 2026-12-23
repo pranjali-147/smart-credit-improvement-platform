@@ -65,19 +65,19 @@ npm run dev
 ## Application Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](./screenshots/dashboard.png)
 
 ### Credit Profile
-![Credit Profile](screenshots/credit-profile.png)
+![Credit Profile](./screenshots/credit-profile.png)
 
 ### Repayment Simulator
-![Repayment Simulator](screenshots/repayment-simulator.png)
+![Repayment Simulator](./screenshots/repayment-simulator.png)
 
 ### Loan Affordability Calculator
-![Loan Calculator](screenshots/loan-affordability.png)
+![Loan Calculator](./screenshots/loan-affordability.png)
 
 ### Gemini AI Assistant
-![AI Assistant](screenshots/ai-assistant.png)
+![AI Assistant](./screenshots/ai-assistant.png)
 
 ## Future Enhancements
 
